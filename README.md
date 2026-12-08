@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [1523-count-odd-numbers-in-an-interval-range](https://github.com/nobin13-code/leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2769-find-the-maximum-achievable-number](https://github.com/nobin13-code/leetcode/tree/master/2769-find-the-maximum-achievable-number) |
 ## Array
 |  |
