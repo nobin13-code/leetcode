@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/nobin13-code/leetcode/tree/master/0009-palindrome-number) |
+| [0367-valid-perfect-square](https://github.com/nobin13-code/leetcode/tree/master/0367-valid-perfect-square) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/nobin13-code/leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2769-find-the-maximum-achievable-number](https://github.com/nobin13-code/leetcode/tree/master/2769-find-the-maximum-achievable-number) |
 | [3099-harshad-number](https://github.com/nobin13-code/leetcode/tree/master/3099-harshad-number) |
@@ -16,4 +17,5 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/nobin13-code/leetcode/tree/master/0035-search-insert-position) |
+| [0367-valid-perfect-square](https://github.com/nobin13-code/leetcode/tree/master/0367-valid-perfect-square) |
 <!---LeetCode Topics End-->
