@@ -6,6 +6,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/nobin13-code/leetcode/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/nobin13-code/leetcode/tree/master/0069-sqrtx) |
+| [0231-power-of-two](https://github.com/nobin13-code/leetcode/tree/master/0231-power-of-two) |
 | [0367-valid-perfect-square](https://github.com/nobin13-code/leetcode/tree/master/0367-valid-perfect-square) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/nobin13-code/leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2769-find-the-maximum-achievable-number](https://github.com/nobin13-code/leetcode/tree/master/2769-find-the-maximum-achievable-number) |
@@ -24,4 +25,12 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/nobin13-code/leetcode/tree/master/0069-sqrtx) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/nobin13-code/leetcode/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/nobin13-code/leetcode/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
