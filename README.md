@@ -9,6 +9,7 @@
 | [0171-excel-sheet-column-number](https://github.com/nobin13-code/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0231-power-of-two](https://github.com/nobin13-code/leetcode/tree/master/0231-power-of-two) |
 | [0367-valid-perfect-square](https://github.com/nobin13-code/leetcode/tree/master/0367-valid-perfect-square) |
+| [0441-arranging-coins](https://github.com/nobin13-code/leetcode/tree/master/0441-arranging-coins) |
 | [1492-the-kth-factor-of-n](https://github.com/nobin13-code/leetcode/tree/master/1492-the-kth-factor-of-n) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/nobin13-code/leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2119-a-number-after-a-double-reversal](https://github.com/nobin13-code/leetcode/tree/master/2119-a-number-after-a-double-reversal) |
@@ -24,6 +25,7 @@
 | [0035-search-insert-position](https://github.com/nobin13-code/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/nobin13-code/leetcode/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/nobin13-code/leetcode/tree/master/0367-valid-perfect-square) |
+| [0441-arranging-coins](https://github.com/nobin13-code/leetcode/tree/master/0441-arranging-coins) |
 ## Newton's Method
 |  |
 | ------- |
