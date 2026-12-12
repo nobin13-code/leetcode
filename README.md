@@ -43,6 +43,7 @@
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/nobin13-code/leetcode/tree/master/0058-length-of-last-word) |
 | [0168-excel-sheet-column-title](https://github.com/nobin13-code/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/nobin13-code/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0344-reverse-string](https://github.com/nobin13-code/leetcode/tree/master/0344-reverse-string) |
