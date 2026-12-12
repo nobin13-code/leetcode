@@ -45,6 +45,7 @@
 | ------- |
 | [0168-excel-sheet-column-title](https://github.com/nobin13-code/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/nobin13-code/leetcode/tree/master/0171-excel-sheet-column-number) |
+| [0344-reverse-string](https://github.com/nobin13-code/leetcode/tree/master/0344-reverse-string) |
 ## Number Theory
 |  |
 | ------- |
@@ -53,4 +54,8 @@
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/nobin13-code/leetcode/tree/master/1492-the-kth-factor-of-n) |
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/nobin13-code/leetcode/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
