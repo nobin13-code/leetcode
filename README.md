@@ -48,6 +48,7 @@
 | [0171-excel-sheet-column-number](https://github.com/nobin13-code/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0344-reverse-string](https://github.com/nobin13-code/leetcode/tree/master/0344-reverse-string) |
 | [0520-detect-capital](https://github.com/nobin13-code/leetcode/tree/master/0520-detect-capital) |
+| [0657-robot-return-to-origin](https://github.com/nobin13-code/leetcode/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/nobin13-code/leetcode/tree/master/0709-to-lower-case) |
 ## Number Theory
 |  |
@@ -61,4 +62,8 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/nobin13-code/leetcode/tree/master/0344-reverse-string) |
+## Simulation
+|  |
+| ------- |
+| [0657-robot-return-to-origin](https://github.com/nobin13-code/leetcode/tree/master/0657-robot-return-to-origin) |
 <!---LeetCode Topics End-->
