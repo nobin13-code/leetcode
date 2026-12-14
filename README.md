@@ -66,4 +66,8 @@
 |  |
 | ------- |
 | [0657-robot-return-to-origin](https://github.com/nobin13-code/leetcode/tree/master/0657-robot-return-to-origin) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/nobin13-code/leetcode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
