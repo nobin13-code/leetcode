@@ -21,6 +21,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/nobin13-code/leetcode/tree/master/0035-search-insert-position) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/nobin13-code/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Binary Search
 |  |
 | ------- |
@@ -50,6 +51,7 @@
 | [0520-detect-capital](https://github.com/nobin13-code/leetcode/tree/master/0520-detect-capital) |
 | [0657-robot-return-to-origin](https://github.com/nobin13-code/leetcode/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/nobin13-code/leetcode/tree/master/0709-to-lower-case) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/nobin13-code/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Number Theory
 |  |
 | ------- |
