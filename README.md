@@ -24,6 +24,7 @@
 | [0035-search-insert-position](https://github.com/nobin13-code/leetcode/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/nobin13-code/leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nobin13-code/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0283-move-zeroes](https://github.com/nobin13-code/leetcode/tree/master/0283-move-zeroes) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/nobin13-code/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Binary Search
 |  |
@@ -67,6 +68,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/nobin13-code/leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/nobin13-code/leetcode/tree/master/0344-reverse-string) |
 ## Simulation
 |  |
