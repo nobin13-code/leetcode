@@ -52,6 +52,7 @@
 | [0058-length-of-last-word](https://github.com/nobin13-code/leetcode/tree/master/0058-length-of-last-word) |
 | [0168-excel-sheet-column-title](https://github.com/nobin13-code/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/nobin13-code/leetcode/tree/master/0171-excel-sheet-column-number) |
+| [0242-valid-anagram](https://github.com/nobin13-code/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/nobin13-code/leetcode/tree/master/0344-reverse-string) |
 | [0520-detect-capital](https://github.com/nobin13-code/leetcode/tree/master/0520-detect-capital) |
 | [0657-robot-return-to-origin](https://github.com/nobin13-code/leetcode/tree/master/0657-robot-return-to-origin) |
@@ -95,4 +96,12 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/nobin13-code/leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nobin13-code/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/nobin13-code/leetcode/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/nobin13-code/leetcode/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
