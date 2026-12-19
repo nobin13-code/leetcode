@@ -8,17 +8,10 @@ class Solution {
             a[s.charAt(i)]++;
             a[t.charAt(i)]--;
         }
-        int f=0;
         for(int i=0;i<256;i++){
             if(a[i]!=0){
-                f=1;
+                return false;
             }
-        }
-        if(f==0){
-            return true;
-        }
-        else{
-            return false;
-        }
+        }return true;
     }
 }
