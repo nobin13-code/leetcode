@@ -96,6 +96,7 @@
 | [0620-not-boring-movies](https://github.com/nobin13-code/leetcode/tree/master/0620-not-boring-movies) |
 | [0627-swap-sex-of-employees](https://github.com/nobin13-code/leetcode/tree/master/0627-swap-sex-of-employees) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/nobin13-code/leetcode/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
+| [1068-product-sales-analysis-i](https://github.com/nobin13-code/leetcode/tree/master/1068-product-sales-analysis-i) |
 ## Divide and Conquer
 |  |
 | ------- |
